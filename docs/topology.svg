@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1053" height="440" viewBox="-399 -261 1053 440">
+<rect x="-399" y="-261" width="1053.0" height="440.0" fill="#1b1f27"/>
+<text x="-371" y="-223" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Enterprise Multi-Area OSPF (LFA FRR + BFD) & IS-IS Branch Integration</text><line x1="-371" y1="-211" x2="626.0" y2="-211" stroke="#334155" stroke-width="1.2"/>
+<svg x="-355" y="-155" overflow="visible" width="490" height="290"><rect x="1" y="1" width="488" height="288" fill="#38bdf8" fill-opacity="0.06" stroke="#29b6f6" stroke-width="2"  rx="10" ry="10" /></svg>
+<svg x="142" y="-155" overflow="visible" width="205" height="290"><rect x="1" y="1" width="203" height="288" fill="#38bdf8" fill-opacity="0.06" stroke="#29b6f6" stroke-width="2"  rx="10" ry="10" /></svg>
+<svg x="355" y="-155" overflow="visible" width="255" height="290"><rect x="1" y="1" width="253" height="288" fill="#38bdf8" fill-opacity="0.09" stroke="#29b6f6" stroke-width="2"  rx="10" ry="10" /></svg>
+<line x1="-267.0" y1="-77.5" x2="-74.5" y2="-76.0" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="-232.0" cy="-77.2" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="-109.5" cy="-76.3" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="-74.5" y1="-76.0" x2="133.0" y2="-77.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="-39.5" cy="-76.3" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="98.0" cy="-77.2" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="-267.0" y1="-77.5" x2="-67.0" y2="82.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="-239.7" cy="-55.6" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="-94.3" cy="60.6" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="-67.0" y1="82.5" x2="133.0" y2="-77.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="-39.7" cy="60.6" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="105.7" cy="-55.6" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="133.0" y1="-77.5" x2="353.0" y2="-77.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="168.0" cy="-77.5" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="318.0" cy="-77.5" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<line x1="353.0" y1="-77.5" x2="553.0" y2="-77.5" stroke="#cbd5e1" stroke-width="2.1"/>
+<circle cx="388.0" cy="-77.5" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+<circle cx="518.0" cy="-77.5" r="4.2" fill="#22c55e" stroke="#1b1f27" stroke-width="1.3"/>
+
+<g transform="translate(-298.0,-99.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="-267.0" y="-108" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R1</text>
+
+<g transform="translate(-104.5,-97.0)">
+  <polygon points="4,10 56,10 60,18 60,36 0,36 0,18" fill="#1e40af" stroke="#1e3a8a" stroke-width="1"/>
+  <polygon points="4,4 56,4 60,18 0,18" fill="#3b82f6" stroke="#93c5fd" stroke-width="1.1"/>
+  <g stroke="#ffffff" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 9 H34 L30 6 M34 9 L30 12"/>
+    <path d="M48 14 H26 L30 11 M26 14 L30 17"/>
+  </g>
+  <g fill="#93c5fd">
+    <rect x="8" y="23" width="6" height="5" rx="1"/>
+    <rect x="18" y="23" width="6" height="5" rx="1"/>
+    <rect x="28" y="23" width="6" height="5" rx="1"/>
+    <rect x="38" y="23" width="6" height="5" rx="1"/>
+    <rect x="48" y="23" width="5" height="5" rx="1" fill="#4ade80"/>
+  </g>
+</g>
+<text x="-74.5" y="-108" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">S5</text>
+
+<g transform="translate(102.0,-99.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="133.0" y="-108" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R3</text>
+
+<g transform="translate(-98.0,60.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="-67.0" y="52" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R2</text>
+
+<g transform="translate(322.0,-99.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="353.0" y="-108" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R4</text>
+
+<g transform="translate(522.0,-99.5)">
+  <ellipse cx="31" cy="33" rx="30" ry="11" fill="#0c4a6e" stroke="#082f49" stroke-width="1"/>
+  <rect x="1" y="13" width="60" height="20" fill="#0369a1"/>
+  <ellipse cx="31" cy="13" rx="30" ry="11" fill="#0ea5e9" stroke="#bae6fd" stroke-width="1.2"/>
+  <g stroke="#ffffff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 10 L26 10 L23 7 M26 10 L23 13"/>
+    <path d="M46 16 L36 16 L39 13 M36 16 L39 19"/>
+    <path d="M31 5 L31 11 L28 8 M31 11 L34 8"/>
+    <path d="M31 21 L31 15 L28 18 M31 15 L34 18"/>
+  </g>
+</g>
+<text x="553.0" y="-108" text-anchor="middle" style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">R5</text>
+<svg x="-95" y="-20" overflow="visible" width="42" height="24"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="17" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">OSPF</text></svg>
+<svg x="-98" y="-2" overflow="visible" width="58" height="24"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="17" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">Area 0</text></svg>
+<svg x="222" y="-10" overflow="visible" width="42" height="24"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="17" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">OSPF</text></svg>
+<svg x="220" y="8" overflow="visible" width="58" height="24"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="17" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">Area 1</text></svg>
+<svg x="462" y="-10" overflow="visible" width="50" height="24"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="17" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">IS-IS</text></svg>
+<svg x="450" y="8" overflow="visible" width="66" height="24"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="17" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f27c63">49.0001</text></svg>
+<svg x="368" y="-42" overflow="visible" width="39" height="23"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="16" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#f27c63">L1-2</text></svg>
+<svg x="545" y="-42" overflow="visible" width="24" height="23"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="16" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#f27c63">L1</text></svg>
+<svg x="-230" y="-138" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/1 (e0/1)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.13.1/24</text></svg>
+<svg x="-145" y="-116" overflow="visible" width="32" height="19"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="12" font-family="Arial, sans-serif" font-size="9" font-weight="normal" fill="#cbd5e1">e0/1</text></svg>
+<svg x="-30" y="-116" overflow="visible" width="32" height="19"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="12" font-family="Arial, sans-serif" font-size="9" font-weight="normal" fill="#cbd5e1">e0/3</text></svg>
+<svg x="5" y="-138" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/1 (e0/1)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.13.3/24</text></svg>
+<svg x="-342" y="-32" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/2 (e0/0)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.12.1/24</text></svg>
+<svg x="-225" y="48" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/3 (e0/1)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.12.2/24</text></svg>
+<svg x="-25" y="48" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/2 (e0/0)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.23.2/24</text></svg>
+<svg x="45" y="-32" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/3 (e0/0)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.23.3/24</text></svg>
+<svg x="155" y="-138" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/2 (e0/2)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.34.3/24</text></svg>
+<svg x="245" y="-138" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/3 (e0/0)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.34.4/24</text></svg>
+<svg x="375" y="-138" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/2 (e0/1)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.45.4/24</text></svg>
+<svg x="465" y="-138" overflow="visible" width="95" height="34"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#e2e8f0">GE0/0/3 (e0/0)</text><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="4" y="26" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#7dd3fc">10.0.45.5/24</text></svg>
+<svg x="-280" y="108" overflow="visible" width="310" height="19"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#94a3b8">Lo0: 10.0.x.x/24  |  OSPF LFA FRR + BFD (500ms x 4)</text></svg>
+<svg x="192" y="108" overflow="visible" width="110" height="19"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#94a3b8">ABR Prefix Filter</text></svg>
+<svg x="402" y="108" overflow="visible" width="180" height="19"><text style="paint-order:stroke;stroke:#1b1f27;stroke-width:4.5px;stroke-linejoin:round" x="5" y="13" font-family="Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#94a3b8">IS-IS Default Route Originate</text></svg>
+</svg>
